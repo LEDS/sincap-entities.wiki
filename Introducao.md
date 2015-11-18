@@ -6,12 +6,12 @@ O SinCap é um sistema de informação que permitirá o CNCDO/ES (Centro de Noti
 Através do SinCap, o fluxo de informação, que compreende desde a notificação do óbito até o registro da captação da córnea, será gerenciado pela equipe do CNCDO/ES, de uma maneira simples e rápida. Através da automatização proporcionada pelo SinCap o CNCDO/ES pretende diminuir o tempo de execução do processo de doação e captação de córnea e minimizar a quantidades de erros de dados que circulam no processo de forma significativa.
 
 ##Reportagens relacionadas ao projeto:
-* Jornal A Gazeta
-* Entrevista a rede TV Vitória
-* Entrevista da FAPES
-* ES.Gov
+* [Jornal A Gazeta](http://gazetaonline.globo.com/_conteudo/2014/08/noticias/cidades/1495041-alunos-do-ifes-criam-sistema-de-captacao-de-cornea.html)
+* [Entrevista a rede TV Vitória](http://www.folhavitoria.com.br/videos/2014/08/2934103-011-captacao-de-orgaos-mais-rapida.html)
+* [Entrevista da FAPES](http://adminweb.es.gov.br/scripts/adm007_1.asp?p=120568)
+* [ES.Gov](http://www.es.gov.br/Noticias/172690/fapes-apoia-projeto-para-melhorar-o-processo-de-doacoes-de-orgaos.htm)
 ##Prêmios:
-* Sincap é Premiado na 11ª Semana Estadual de Ciência e Tecnologia
+* [Sincap é Premiado na 11ª Semana Estadual de Ciência e Tecnologia](http://leds.sr.ifes.edu.br/sincap-e-premiado-na-11a-semana-estadual-de-ciencia-e-tecnologia/)
 
-Apoio:
+##Apoio:
 Agradecemos à FAPES (Fundação de Amparo à Pesquisa do Espírito Santo) pelo apoio financeiro dado pelo Edital FAPES Nº 19/2012 Inovação Social.
