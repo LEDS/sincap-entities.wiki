@@ -2,4 +2,4 @@
 
 # DIAGRAMA DE CLASSES
 
-# Cenários
+# CENÁRIOS
