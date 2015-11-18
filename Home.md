@@ -14,5 +14,10 @@ Através do SinCap, o fluxo de informação, que compreende desde a notificaçã
 ##Prêmios:
 * [Sincap é Premiado na 11ª Semana Estadual de Ciência e Tecnologia](http://leds.sr.ifes.edu.br/sincap-e-premiado-na-11a-semana-estadual-de-ciencia-e-tecnologia/)
 
+##Artigos relacionados:
+* MIRANDA, G. M. ; JR., PAULO S. SANTOS ; Calhau Fernandes ; COSTA, M. . Uma abordagem para extração de artefatos de software de modelos de Arquitetura Corporativa de TI. In: WBGPN - Simpósio Brasileiro de Sistemas de Informação, 2014, Londrina. SBSI 2014 - Simpósio Brasileiro de Sistemas de Informação, 2014.
+* SOUSA, H. T. ; SILVA, T. S. ; SANTOS JUNIOR, P. S. ; CALHAU, R. ; COSTA, M. B. . Apoio Automatizado ao Planejamento de Sprints em Projetos Scrum. In: XI Simpósio Brasileiro de Sistemas de Informação, 2015, Goiania. Anais do XI Simpósio Brasileiro de Sistemas de Informação, 2015.
+* PEREIRA, L. ; CALHAU, R. ; SANTOS JUNIOR, P. S. ; COSTA, M. B. . Ontologia de Domínio de Doação de Órgãos e Tecidos para apoio a Integração Semântica de Sistemas.. In: IberoAmerican Conference on Software Engineering, 2015, Lima. Proceedings of the 18th IberoAmerican Conference on Software Engineering. Lima - Peru: Universidad Cat olica San Pablo, 2015. v. 1.
+
 ##Apoio:
 Agradecemos à FAPES (Fundação de Amparo à Pesquisa do Espírito Santo) pelo apoio financeiro dado pelo Edital FAPES Nº 19/2012 Inovação Social.
